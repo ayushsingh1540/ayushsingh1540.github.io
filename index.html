@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3e8">
+  <meta name="description" content="Ayush Singh builds document search tools, automates banking tests, and works on backend systems. Explore his engineering portfolio and try a document search.">
+  <title>Ayush Singh · Software engineer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231a382f'/%3E%3Ctext x='32' y='48' text-anchor='middle' fill='%23f7f3e8' font-size='51'%3E%E2%99%A0%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="search.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap mast">
+    <a class="wordmark" href="#top"><span class="brand-suit" aria-hidden="true">♠</span> Ayush Singh<span class="red">.</span></a>
+    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker"><span class="rule"></span> Software engineer</p>
+        <h1 id="hero-title">Jack of all.<br><em>Ace of none.</em></h1>
+        <p class="lead">I’m Ayush. I build tools that find answers in documents, test the software behind banking transactions, and help ship the systems that run them.</p>
+        <div class="actions"><a class="button" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="text-link" href="https://github.com/ayushsingh1540">GitHub <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="art" role="img" aria-label="A fan of playing cards topped by a custom Jack of Spades, holding a fountain pen and wearing a circuit-patterned jacket.">
+        <div class="deck"><div class="card back first"></div><div class="card back second"></div><img class="card face" src="jack-of-spades.webp" width="700" height="1050" alt="" fetchpriority="high"></div>
+      </div>
+    </section>
+    <div class="discipline-bar"><div class="wrap disciplines">
+      <span><b aria-hidden="true">♠</b> Document AI</span><span><b aria-hidden="true">♦</b> Backend APIs</span><span><b aria-hidden="true">♣</b> Test automation</span><span><b aria-hidden="true">♥</b> Banking systems</span>
+    </div></div>
+    <section class="wrap section" id="work" aria-labelledby="work-title">
+      <p class="kicker"><span class="rule"></span> Selected work</p>
+      <h2 id="work-title">The document assistant<span class="red">.</span></h2>
+      <div class="project-grid">
+        <div><p class="intro">Ask a question. See the passage behind the answer.</p>
+          <p>I built a Streamlit app that lets someone upload documents, ask a question in plain English, and inspect the text used to answer it.</p>
+          <p><a class="text-link" href="https://github.com/ayushsingh1540/rag-document-assistant">View project on GitHub ↗</a></p><details><summary>How I built it</summary><p>An ingestion pipeline splits documents into overlapping passages and stores embeddings in SQLite. Sentence Transformers encodes the question, FAISS retrieves related passages, and a FastAPI backend passes that context to Ollama to generate an answer.</p></details>
+        </div>
+        <div class="sample"><div class="sample-top"><span class="pip" aria-hidden="true">♦</span> Retrieval example</div>
+          <h3>Find a release note</h3><p>Try a keyword search across three sample notes. The full project uses semantic search.</p>
+          <form id="search-form" hidden role="search"><label for="query">Search the notes</label><div class="input-row"><input id="query" name="query" type="search" value="rollback" autocomplete="off" maxlength="120"><button type="submit">Search</button></div></form>
+          <div id="result" role="status" aria-live="polite"><small>Release handbook · Rollback</small><p>“If a deployment fails its smoke tests, restore the last verified build and repeat the health checks.”</p></div>
+          <details class="notes"><summary>Read the sample notes</summary><dl id="notes">
+            <dt>Rollback</dt><dd>If a deployment fails its smoke tests, restore the last verified build and repeat the health checks.</dd>
+            <dt>Test coverage</dt><dd>Run the regression suite against transfers, withdrawals, and balance enquiries before signing off a release.</dd>
+            <dt>Database migration</dt><dd>Compare row counts and account balances before and after the migration. Record discrepancies for review.</dd>
+          </dl></details>
+        </div>
+      </div>
+    </section>
+    <section class="experience" id="about"><div class="section wrap">
+      <p class="kicker"><span class="rule"></span> Experience</p>
+      <div class="experience-grid"><div><h2>Engineering in<br><em>production.</em></h2><p class="role">Technical Consultant<br><strong>Oracle Financial Services Software</strong></p><p class="date">Since August 2023</p></div>
+        <div class="work-list">
+          <article><span aria-hidden="true">♣</span><div><h3>Banking test automation</h3><p>I built Java and Selenium frameworks for <strong>40+ end-to-end transaction flows</strong>, improving regression coverage by 70%. I integrated the suites with Jenkins and Maven for release testing.</p></div></article>
+          <article><span aria-hidden="true">♦</span><div><h3>API and database validation</h3><p>I automated REST and SOAP checks with Java and Postman. My SQL checks on transactions, balances, and accruals helped reduce production defects by 40%.</p></div></article>
+          <article><span aria-hidden="true">♠</span><div><h3>Core banking upgrades</h3><p>I worked on a FLEXCUBE upgrade from 14.7 to 14.8, from patching and EAR packaging through clustered deployment. I also migrated legacy services from Oracle 11g to 19c.</p></div></article>
+        </div>
+      </div>
+      <p class="education"><strong>B.Tech, Computer Science Engineering</strong><span>Dehradun Institute of Technology · 2019–2023</span></p>
+    </div></section>
+    <section class="wrap section contact" id="contact"><div><p class="kicker"><span class="rule"></span> Get in touch</p><h2>What are you<br><em>building?</em></h2></div><div class="contact-info"><p>Tell me what you’re trying to build, find, or automate.</p><a class="email" href="mailto:ayush1540abc@gmail.com">ayush1540abc@gmail.com <span aria-hidden="true">↗</span></a><div class="social"><a href="https://github.com/ayushsingh1540">GitHub ↗</a><a href="https://www.linkedin.com/in/ayush-singh-0b7794203/">LinkedIn ↗</a></div></div></section>
+  </main>
+  <footer class="wrap"><span>♠ &nbsp; Ayush Singh</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
